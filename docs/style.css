@@ -1,35 +1,34 @@
-/* Colors are the chess ground of the app (src/ui/tokens.ts), the fonts are the app's own. */
-@font-face { font-family: Literata; src: url(Literata_700Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+/* Colors and font are the app's own (src/ui/tokens.ts). */
 @font-face { font-family: Figtree; src: url(Figtree_400Regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Figtree; src: url(Figtree_700Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #EEF3E0; color: #161D11; font: 400 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem)/1.5 Figtree, system-ui, sans-serif; }
+body { margin: 0; background: #0F0E1C; color: #F6F1E7; font: 400 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem)/1.5 Figtree, system-ui, sans-serif; }
 .wrap { width: min(100%, 68rem); margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2.5rem); }
-.top { background: #CEDE8E; }
+.top { background: linear-gradient(#35265F, #6B3A66 55%, #B4585A 82%, #DD9058); }
 .lead { display: grid; gap: 2rem; padding-top: 2rem; }
 .lead > * { min-width: 0; }
-h1, h2 { font-family: Literata, Georgia, serif; line-height: 1.15; text-wrap: balance; margin: 0; }
+h1, h2 { font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; margin: 0; }
 h1 { font-size: clamp(2rem, 1.4rem + 2.8vw, 3.25rem); }
 h2 { font-size: clamp(1.625rem, 1.4rem + 1vw, 2.125rem); }
 p { max-width: 60ch; margin: 1rem 0 0; }
-.button { display: inline-block; margin-top: 1.5rem; padding: 1rem 1.75rem; border-radius: 1rem; background: #161D11; color: #EEF3E0; font-weight: 700; text-decoration: none; box-shadow: 0 5px 0 #3D5224; }
-.button:hover { background: #3D5224; }
-.button:active { transform: translateY(4px); box-shadow: 0 1px 0 #3D5224; }
-.wait { padding: 1rem 1.25rem; border-radius: 1rem; background: #EEF3E0; font-weight: 700; }
-a { color: #3D5224; text-underline-offset: 0.2em; }
-a:focus-visible, .shots:focus-visible { outline: 3px solid #161D11; outline-offset: 4px; }
-.phone { display: block; width: min(76%, 19rem); height: 24rem; object-fit: cover; object-position: top; margin: 0 auto; border: 6px solid #161D11; border-bottom: 0; border-radius: 2rem 2rem 0 0; }
+.button { display: inline-block; margin-top: 1.5rem; padding: 1rem 1.75rem; border-radius: 999px; background: #F6F1E7; color: #0F0E1C; font-weight: 700; text-decoration: none; }
+.button:hover { background: #FFE3A6; }
+.button:active { transform: scale(0.97); }
+.wait { padding: 1rem 1.25rem; border-radius: 1rem; background: #1E1D2B; font-weight: 700; }
+a { color: #FFE3A6; text-underline-offset: 0.2em; }
+a:focus-visible, .shots:focus-visible { outline: 3px solid #FFE3A6; outline-offset: 4px; }
+.phone { display: block; width: min(76%, 19rem); height: 24rem; object-fit: cover; object-position: top; margin: 0 auto; border: 6px solid #0A0914; border-bottom: 0; border-radius: 2rem 2rem 0 0; }
 section { padding-top: clamp(3rem, 7vw, 5rem); }
 .steps { margin: 1.5rem 0 0; padding: 0; list-style: none; counter-reset: s; max-width: 46rem; }
 .steps li { counter-increment: s; position: relative; padding: 0 0 1.5rem 3.5rem; }
-.steps li::before { content: counter(s); position: absolute; left: 0; top: -0.2rem; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #3D5224; color: #EEF3E0; display: grid; place-items: center; font-weight: 700; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: -0.2rem; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #FFE3A6; color: #241B08; display: grid; place-items: center; font-weight: 700; }
 .inside { margin: 1.5rem 0 0; }
 .inside div { padding: 0 0 1.25rem; }
 dt { font-weight: 700; }
 dd { margin: 0; max-width: 60ch; }
 .shots { display: flex; gap: 1rem; overflow-x: auto; margin-top: 1.5rem; padding-bottom: 1rem; }
-.shots img { width: min(62vw, 15rem); height: auto; flex: none; border-radius: 1.25rem; border: 4px solid #161D11; }
-footer { margin-top: 4rem; padding: 1.5rem 0 3rem; border-top: 2px solid #A7AD92; font-size: 1rem; }
+.shots img { width: min(62vw, 15rem); height: auto; flex: none; border-radius: 1.25rem; border: 1px solid #444257; }
+footer { margin-top: 4rem; padding: 1.5rem 0 3rem; border-top: 1px solid #444257; font-size: 1rem; }
 footer a { display: inline-block; min-height: 24px; }
 @media (min-width: 48rem) {
   .lead { grid-template-columns: 1.5fr 1fr; align-items: center; }
